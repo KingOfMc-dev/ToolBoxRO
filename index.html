@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="ToolboxRO — unelte online gratuite pentru elevi, România și utilizare zilnică. Calculatoare, countdown-uri, conversii, generatoare și utilitare.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://toolboxro.pages.dev/">
+  <title>ToolboxRO — Unelte online gratuite</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="ToolboxRO">
+      <span class="brand-mark"><i data-lucide="wrench"></i></span>
+      <span>Toolbox<span>RO</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#elevi">Elevi</a><a href="#romania">România</a><a href="#unelte">Unelte</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" aria-label="Schimbă tema"><i data-lucide="sun-moon"></i></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> Gratuit • rapid • fără cont</div>
+        <h1>Uneltele de care ai nevoie.<br><span>Într-un singur loc.</span></h1>
+        <p>Calculatoare, countdown-uri, utilitare și instrumente pentru elevi și viața de zi cu zi.</p>
+        <div class="search-wrap">
+          <i data-lucide="search"></i>
+          <input id="search" type="search" placeholder="Caută o unealtă… ex. medie, countdown, text" autocomplete="off">
+          <kbd>Ctrl K</kbd>
+        </div>
+        <div class="quick">
+          <a href="#elevi">🎓 Elevi</a><a href="#romania">🇷🇴 România</a><a href="#unelte">🛠️ Toate uneltele</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="mini-label">ACUM ÎN ROMÂNIA</div>
+        <div id="clock" class="big-clock">--:--:--</div>
+        <div id="dateNow" class="muted">Se încarcă…</div>
+        <div class="stats">
+          <div><span id="dayOfYear">—</span><small>ziua anului</small></div>
+          <div><span id="daysLeft">—</span><small>zile rămase</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="elevi">
+      <div class="section-head"><div><span class="section-kicker">🎓 PENTRU ELEVI</span><h2>Școală, fără calcule inutile</h2></div><span class="count">4 unelte</span></div>
+      <div class="tool-grid">
+        <article class="tool-card featured" data-name="calculator medie medie note elevi">
+          <div class="tool-icon"><i data-lucide="graduation-cap"></i></div><span class="tag">POPULAR</span>
+          <h3>Calculator medie</h3><p>Calculează instant media notelor introduse.</p>
+          <button class="open-tool" data-tool="average">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="calculator bac bacalaureat nota medie">
+          <div class="tool-icon"><i data-lucide="calculator"></i></div>
+          <h3>Calculator BAC</h3><p>Calculează media celor trei probe scrise.</p>
+          <button class="open-tool" data-tool="bac">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="countdown numaratoare examen evaluare bac zile">
+          <div class="tool-icon"><i data-lucide="timer"></i></div>
+          <h3>Countdown</h3><p>Vezi exact cât timp mai este până la o dată.</p>
+          <button class="open-tool" data-tool="countdown">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="cronometru pomodoro invatat timer">
+          <div class="tool-icon"><i data-lucide="hourglass"></i></div>
+          <h3>Focus Timer</h3><p>Pomodoro simplu pentru sesiuni de învățat.</p>
+          <button class="open-tool" data-tool="timer">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="romania">
+      <div class="section-head"><div><span class="section-kicker">🇷🇴 ROMÂNIA</span><h2>Utilitare pentru fiecare zi</h2></div><span class="count">4 unelte</span></div>
+      <div class="tool-grid">
+        <article class="tool-card" data-name="calendar data ziua saptamanii">
+          <div class="tool-icon"><i data-lucide="calendar-days"></i></div><h3>Calendar rapid</h3><p>Află ziua săptămânii și diferența dintre două date.</p>
+          <button class="open-tool" data-tool="date">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="ora exacta ceas timp romania">
+          <div class="tool-icon"><i data-lucide="clock-3"></i></div><h3>Ora exactă</h3><p>Ceas live sincronizat cu ora dispozitivului.</p>
+          <button class="open-tool" data-tool="clock">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="zile weekend sambata duminica">
+          <div class="tool-icon"><i data-lucide="calendar-check-2"></i></div><h3>Până la weekend</h3><p>Numără zilele până la următoarea sâmbătă.</p>
+          <button class="open-tool" data-tool="weekend">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="diferenta date zile calculator date">
+          <div class="tool-icon"><i data-lucide="calendar-range"></i></div><h3>Diferență între date</h3><p>Calculează câte zile sunt între două date.</p>
+          <button class="open-tool" data-tool="date">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="unelte">
+      <div class="section-head"><div><span class="section-kicker">🛠️ TOOLBOX</span><h2>Unelte rapide</h2></div><span class="count">5 unelte</span></div>
+      <div class="tool-grid">
+        <article class="tool-card" data-name="generator username nume utilizator gaming">
+          <div class="tool-icon"><i data-lucide="at-sign"></i></div><h3>Username Generator</h3><p>Generează variante de username pentru gaming și social.</p>
+          <button class="open-tool" data-tool="username">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="text fancy font generator text">
+          <div class="tool-icon"><i data-lucide="type"></i></div><h3>Text Fancy</h3><p>Transformă textul în stiluri Unicode care pot fi copiate.</p>
+          <button class="open-tool" data-tool="fancy">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="conversie unitati lungime temperatura">
+          <div class="tool-icon"><i data-lucide="repeat-2"></i></div><h3>Conversii</h3><p>Conversii rapide pentru lungime, greutate și temperatură.</p>
+          <button class="open-tool" data-tool="convert">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="calculator procent procentaj">
+          <div class="tool-icon"><i data-lucide="percent"></i></div><h3>Calculator procente</h3><p>Procente, reduceri și creșteri calculate instant.</p>
+          <button class="open-tool" data-tool="percent">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+        <article class="tool-card" data-name="zar random numar aleator">
+          <div class="tool-icon"><i data-lucide="dices"></i></div><h3>Random</h3><p>Generează numere aleatorii și aruncă zarul virtual.</p>
+          <button class="open-tool" data-tool="random">Deschide <i data-lucide="arrow-up-right"></i></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="seo-note">
+      <div><i data-lucide="zap"></i></div>
+      <div><h2>Rapid, simplu, fără cont.</h2><p>ToolboxRO este construit pentru instrumente care se deschid instant și funcționează direct în browser.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="brand-mark"><i data-lucide="wrench"></i></span><span>Toolbox<span>RO</span></span></div>
+    <div>© <span id="year"></span> ToolboxRO</div>
+    <div class="footer-links"><a href="#top">Acasă</a><a href="#unelte">Unelte</a><a href="#romania">România</a></div>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div><div class="modal-box" role="dialog" aria-modal="true">
+      <button class="close" id="closeModal" aria-label="Închide"><i data-lucide="x"></i></button>
+      <div id="toolContent"></div>
+    </div>
+  </div>
+</body>
+</html>
